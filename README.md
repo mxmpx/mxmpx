@@ -2,10 +2,11 @@
 
 # Hi, I'm Musa (`mxmpx`) 👋
 
-**Full-Stack Developer · Creator of [Shiki MX App](https://shikimxapp.online) · [@Mxmpx-Inc](https://github.com/Mxmpx-Inc)**
+**⚡ Vibecoder & AI-Assisted Builder · Creator of [Shiki MX App](https://shikimxapp.online) · [@Mxmpx-Inc](https://github.com/Mxmpx-Inc)**
 
-🇺🇿 Uzbekistan · `he/him`
+📍 Uzbekistan · `he/him`
 
+[![Vibecoder](https://img.shields.io/badge/Style-Vibecoder%20⚡-8A2BE2?style=for-the-badge)](https://github.com/mxmpx)
 [![Website](https://img.shields.io/badge/Website-shikimxapp.online-F5C518?style=for-the-badge&logo=googlechrome&logoColor=111111)](https://shikimxapp.online)
 [![Telegram](https://img.shields.io/badge/Telegram-@mxmpx-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mxmpx)
 [![Email](https://img.shields.io/badge/Email-xxmusagamerxx@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:xxmusagamerxx@gmail.com)
@@ -16,10 +17,11 @@
 
 ### 👨‍💻 About Me
 
+- ⚡ **Vibecoder** — turning ideas into shipped full-stack products at high speed through AI-assisted development.
 - 🔭 Currently building **[Shiki MX App](https://github.com/mxmpx/shikimxapp)** — a modern full-stack web client & PWA for Shikimori with HLS/MP4 player, manga reader, Google OAuth & One Tap, Web Push (FCM), and Google Drive/Calendar sync.
 - 📱 Exploring native mobile & cross-platform development (**Kotlin / Java / Flutter**).
 - 🏢 Founder of **[@Mxmpx-Inc](https://github.com/Mxmpx-Inc)**.
-- 💬 Ask me about **TypeScript, React, Python (Flask), Kotlin/Gradle, HLS streaming, OAuth 2.0, and Telegram bots**.
+- 💬 Ask me about **Vibecoding, AI workflows, TypeScript, React, Python (Flask), Kotlin/Gradle, HLS streaming, and Telegram bots**.
 
 ---
 
